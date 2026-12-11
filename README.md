@@ -1,45 +1,42 @@
-```markdown
-# ♟️ Chess Games
+# ♟️ Mis Partidas de Ajedrez
 
-This repository contains my personal chess games in PGN format.
+Este repositorio contiene todas mis partidas de ajedrez en formato **PGN (Portable Game Notation)**.
 
-## Purpose
+## 📌 Objetivo
 
-The goal of this repository is to keep a complete history of my games so I can:
+El propósito de este repositorio es llevar un registro de mi progreso como jugador de ajedrez, almacenando todas las partidas que juego para poder:
 
-- Track my progress over time.
-- Analyze mistakes and improvements.
-- Study openings, middlegames, and endgames.
-- Compare my performance against different opponents and chess engines.
+- Analizar errores y aciertos.
+- Medir mi evolución con el tiempo.
+- Estudiar aperturas, medio juego y finales.
+- Comparar partidas contra jugadores y motores de ajedrez.
+- Mantener un historial ordenado de todas mis partidas.
 
-## Repository Structure
+## 📂 Estructura del repositorio
 
-```
+```text
 .
-├── ChessArg.pgn          # Main PGN database containing all my games
-├── README.md
+├── ChessArg.pgn      # Base de datos principal con todas mis partidas
+└── README.md
 ```
 
-## Format
+## 📄 Formato
 
-All games are stored in **PGN (Portable Game Notation)**, the standard format used by most chess software.
-
-These files can be opened with applications such as:
+Las partidas están almacenadas en formato **PGN**, un estándar compatible con la mayoría de programas y plataformas de ajedrez, como:
 
 - Arena Chess GUI
 - DroidFish
 - Scid vs. PC
 - ChessBase
-- Lichess Analysis Board
-- Chess.com Analysis
+- Lichess
+- Chess.com
 
-## Notes
+## 📝 Notas
 
-- Games are added chronologically.
-- Both online games and games against chess engines may be included.
-- This repository serves as a personal archive and training log.
+- Las partidas se agregan de forma cronológica.
+- El repositorio incluye partidas contra jugadores reales y motores de ajedrez.
+- El objetivo principal es el aprendizaje y la mejora continua.
 
 ---
 
-*"Every game is another opportunity to improve."*
-```
+> *"Cada partida, gane o pierda, es una oportunidad para aprender."*
